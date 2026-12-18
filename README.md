@@ -67,7 +67,17 @@ Each algorithm is executed multiple times, and the average execution time is cal
 
 Some algorithms have execution or memory limitations depending on the dataset size.
 
-## 6. Technologies Used
+## 6. Statuts possibles d'un résultat
+
+| Statut | Signification |
+|---|---|
+| `COMPLETED` | L'algorithme a terminé normalement |
+| `SKIPPED` | Algorithme non exécuté (trop coûteux, ex: n > 20) |
+| `TIMEOUT` | Interrompu en cours (temps limite dépassé) |
+
+---
+ ZIDI HADA F README
+## 7. Technologies Used
 
 - C++
 - Code::Blocks
